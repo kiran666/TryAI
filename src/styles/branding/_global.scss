@@ -1,0 +1,17 @@
+@use './variables.scss' as *;
+
+body {
+  background: $background;
+  color: $text-dark;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: $primary-green;
+  text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+  }
+}

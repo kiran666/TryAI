@@ -1,0 +1,16 @@
+@use './variables.scss' as *;
+
+.blinkit-card {
+  background: $card-bg;
+  border-radius: 22px;
+  box-shadow: $shadow;
+  border: 1.5px solid $border;
+  padding: 1.5em 1.2em;
+  margin: 0.5em 0;
+  transition: box-shadow 0.2s, border 0.2s;
+  color: $text-dark;
+  &:hover {
+    box-shadow: 0 12px 36px 0 rgba(0,180,75,0.18), 0 2px 8px 0 rgba(0,0,0,0.06);
+    border-color: rgba(0,180,75,0.18);
+  }
+}

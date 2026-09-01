@@ -8,12 +8,16 @@ interface RealEstateState {
   properties: any[]
   loading: boolean
   filter: string
+  searchResults: any[]
+  searchLocation: string
 }
 
 const initialState: RealEstateState = {
   properties: [],
   loading: false,
   filter: '',
+  searchResults: [],
+  searchLocation: '',
 }
 
 export const realEstateReducer = (
@@ -35,6 +39,18 @@ export const realEstateReducer = (
       return {
         ...state,
         filter: action.payload,
+      }
+    case 'REAL_ESTATE_SEARCH_BY_LOCATION':
+      return {
+        ...state,
+        searchLocation: action.payload,
+        loading: true,
+      }
+    case 'REAL_ESTATE_SET_SEARCH_RESULTS':
+      return {
+        ...state,
+        searchResults: action.payload,
+        loading: false,
       }
     default:
       return state

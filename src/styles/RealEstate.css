@@ -1,57 +1,306 @@
-.real-estate-container {
+.real-estate-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #09090a 0%, #101214 100%);
+  color: #f5f1ec;
+}
+
+.listing-shell {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 40px 20px;
+  padding: 0 20px 80px;
 }
 
-.header {
-  margin-bottom: 40px;
+.listing-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(125, 29, 45, 0.8), rgba(10, 10, 12, 0.7)),
+    url('https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  padding: 72px 20px;
 }
 
-.back-button {
-  display: inline-block;
-  padding: 10px 20px;
-  background-color: #667eea;
+.listing-hero__content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: #e6a9b3;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.listing-hero h1 {
+  margin: 0;
+  max-width: 760px;
+  font-size: clamp(2.6rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+  color: white;
+}
+
+.listing-hero p {
+  margin: 20px 0 0;
+  max-width: 620px;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 1.6rem;
+  background: linear-gradient(135deg, #7d1d2d 0%, #a52e45 100%);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 16px 30px rgba(125, 29, 45, 0.35);
+  transition: transform 0.2s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-1px);
+}
+
+.filter-form {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0 40px;
+  background: rgba(22, 24, 28, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.2);
+}
+
+.filter-field,
+.field {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  color: #f5f1ec;
+  padding: 0.9rem 1rem;
+  font-size: 0.96rem;
+}
+
+.filter-field option,
+.field option {
+  color: #111;
+}
+
+.filter-button {
+  min-height: 52px;
+}
+
+.featured-section,
+.why-choose,
+.contact-section {
+  margin-top: 22px;
+}
+
+.featured-section h2,
+.why-choose h2,
+.contact-section h2,
+.property-grid h2 {
+  margin: 0 0 18px;
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  color: white;
+}
+
+.featured-panel {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 0;
+  background: rgba(22, 24, 28, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: 0 24px 40px rgba(0, 0, 0, 0.18);
+}
+
+.featured-panel__image {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+}
+
+.featured-panel__content {
+  padding: 28px;
+}
+
+.featured-panel__content h3 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+  color: white;
+}
+
+.featured-panel__price,
+.property-card__price {
+  color: #f1b1ba;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.featured-panel__location,
+.property-card__location {
+  color: #b9b3ac;
+  font-size: 0.92rem;
+  margin-bottom: 18px;
+}
+
+.featured-panel__features,
+.property-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 0 0 22px;
+  list-style: none;
+}
+
+.featured-panel__features li,
+.property-card__tags li {
+  background: rgba(125, 29, 45, 0.16);
+  border: 1px solid rgba(125, 29, 45, 0.3);
+  color: #f9d7dd;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 0.75rem;
+}
+
+.property-grid {
+  margin-top: 28px;
+}
+
+.property-grid__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.property-card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(22, 24, 28, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 22px 38px rgba(0, 0, 0, 0.14);
+}
+
+.property-card__image {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.property-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.property-card__content h3 {
+  margin: 0 0 10px;
+  color: white;
+  font-size: 1.3rem;
+}
+
+.property-card__link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   color: white;
   text-decoration: none;
-  border-radius: 6px;
-  margin-bottom: 20px;
-  transition: background-color 0.3s ease;
+  font-weight: 700;
 }
 
-.back-button:hover {
-  background-color: #764ba2;
+.why-choose__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-.header h1 {
-  font-size: 2.5rem;
-  color: #333;
-  margin: 10px 0 0 0;
+.why-choose__list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 16px;
+  padding: 18px 20px;
+  color: #e7e0d8;
 }
 
-.content {
-  background-color: #f5f5f5;
-  padding: 30px;
-  border-radius: 12px;
-  color: #333;
-  font-size: 1.1rem;
-  line-height: 1.6;
+.checkmark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(125, 29, 45, 0.18);
+  color: #f6c3cc;
+  font-weight: 700;
 }
 
-.content p {
-  margin: 10px 0;
+.contact-form {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: rgba(22, 24, 28, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 28px;
 }
 
-@media (max-width: 768px) {
-  .real-estate-container {
-    padding: 20px 15px;
+.submit-button {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .filter-form,
+  .property-grid__list,
+  .featured-panel,
+  .why-choose__list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .listing-shell {
+    padding-inline: 14px;
   }
 
-  .header h1 {
-    font-size: 2rem;
+  .listing-hero {
+    padding-top: 52px;
+    padding-bottom: 52px;
   }
 
-  .content {
-    padding: 20px;
+  .filter-form {
+    padding: 16px;
   }
 }

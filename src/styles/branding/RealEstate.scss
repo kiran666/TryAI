@@ -1,0 +1,27 @@
+@use './variables.scss' as *;
+
+.real-estate-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: $background;
+  min-height: 100vh;
+}
+
+.real-estate-header {
+  color: $primary-green;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.property-card {
+  @extend .blinkit-card;
+  margin-bottom: 1.5em;
+}
+
+@media (max-width: 768px) {
+  .real-estate-header {
+    font-size: 1.5rem;
+  }
+}

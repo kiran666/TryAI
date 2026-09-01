@@ -1,0 +1,18 @@
+// Carfax-inspired luxury palette
+$brand-black: #0d0d10;
+$brand-black-soft: #141619;
+$brand-maroon: #7d1d2d;
+$brand-maroon-dark: #5d1220;
+$brand-maroon-light: #c77684;
+$background: #09090a;
+$panel: #17191d;
+$card-bg: #121417;
+$text-dark: #f5f1ec;
+$text-light: #ffffff;
+$muted: #b9b3ac;
+$border: rgba(255, 255, 255, 0.08);
+$shadow: 0 28px 60px rgba(0, 0, 0, 0.38);
+
+// Backward-compatible aliases for existing branding styles
+$primary-green: $brand-maroon;
+$secondary-green: $brand-maroon-dark;

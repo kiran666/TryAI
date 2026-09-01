@@ -1,5 +1,5 @@
-import Home from '../pages/Home/Home'
-import RealEstate from '../pages/RealEstate/RealEstate'
+import Home from '../app/pages/Home/Home'
+import { RealEstate } from '../app/pages/RealEstate/RealEstate'
 
 export const routes = [
   {

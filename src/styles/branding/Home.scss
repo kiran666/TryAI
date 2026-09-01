@@ -1,0 +1,90 @@
+@use './variables.scss' as *;
+
+.home-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: $background;
+  min-height: 100vh;
+}
+
+.home-container h1 {
+  text-align: center;
+  font-size: 2.7rem;
+  margin-bottom: 10px;
+  color: $primary-green;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: $secondary-green;
+  margin-bottom: 40px;
+}
+
+.tiles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px;
+  border-radius: 22px;
+  background: $card-bg;
+  color: $text-dark;
+  text-decoration: none;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+  box-shadow: $shadow;
+  min-height: 250px;
+  border: 1.5px solid $border;
+}
+
+.tile:hover {
+  transform: translateY(-7px) scale(1.03);
+  box-shadow: 0 12px 36px 0 rgba(0,180,75,0.18), 0 2px 8px 0 rgba(0,0,0,0.06);
+  border-color: #00b44b33;
+}
+
+.tile-icon {
+  font-size: 3.2rem;
+  margin-bottom: 18px;
+  color: $primary-green;
+}
+
+.tile h2 {
+  margin: 10px 0 6px 0;
+  font-size: 1.35rem;
+  text-align: center;
+  font-weight: 700;
+  color: $text-dark;
+}
+
+.tile p {
+  text-align: center;
+  font-size: 1rem;
+  opacity: 0.85;
+  margin: 0;
+  color: #444;
+}
+
+@media (max-width: 768px) {
+  .home-container h1 {
+    font-size: 2rem;
+  }
+  .tiles-grid {
+    grid-template-columns: 1fr;
+  }
+  .tile {
+    min-height: 180px;
+    padding: 18px 10px;
+  }
+}
