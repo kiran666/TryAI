@@ -1,8 +1,11 @@
 import { Link } from 'react-router-dom'
 import Breadcrumbs from '../../../components/Breadcrumbs'
+import { homePageMock } from '../../../mocks/home'
 import '../../../styles/Home.scss'
 
 const Home = () => {
+  const { eyebrow, heading, intro, choices, featured } = homePageMock
+
   return (
     <div className="home-page">
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '24px 20px 0' }}>
@@ -21,45 +24,38 @@ const Home = () => {
 
       <main className="hero-section">
         <div className="hero-copy">
-          <p className="eyebrow">Foundation for your next chapter</p>
-          <h1>Find a home, or list your property with confidence.</h1>
-          <p className="intro">
-            Punadhi connects buyers with trusted homes and gives property owners a secure way to list their property for admin review, payment verification, and approval.
-          </p>
+          <p className="eyebrow">{eyebrow}</p>
+          <h1>{heading}</h1>
+          <p className="intro">{intro}</p>
 
           <div className="home-choices">
-            <Link to="/real-estate" className="choice-card">
-              <span className="choice-label">For customers</span>
-              <h2>Buy or view listings</h2>
-              <p>Browse verified homes and property opportunities in your preferred area.</p>
-              <span className="choice-link">View listings →</span>
-            </Link>
-
-            <Link to="/post-property" className="choice-card alt">
-              <span className="choice-label">For property owners</span>
-              <h2>Post your property</h2>
-              <p>Submit your listing details and let the admin team review, verify payment, and approve it.</p>
-              <span className="choice-link">Post property →</span>
-            </Link>
+            {choices.map((choice) => (
+              <Link key={choice.title} to={choice.to} className={`choice-card ${choice.variant === 'alt' ? 'alt' : ''}`}>
+                <span className="choice-label">{choice.label}</span>
+                <h2>{choice.title}</h2>
+                <p>{choice.description}</p>
+                <span className="choice-link">{choice.linkText}</span>
+              </Link>
+            ))}
           </div>
         </div>
 
         <div className="hero-visual" aria-label="Featured home preview">
           <div className="property-card">
             <div className="property-image">
-              <span className="property-badge">Featured</span>
+              <span className="property-badge">{featured.badge}</span>
             </div>
             <div className="property-body">
               <div className="property-row">
                 <div>
                   <span className="property-label">Price</span>
-                  <strong>₹1,240,000</strong>
+                  <strong>{featured.price}</strong>
                 </div>
-                <span className="status-pill">For Sale</span>
+                <span className="status-pill">{featured.status}</span>
               </div>
 
-              <h2>Modern Hillside Villa</h2>
-              <p>4 Beds • 3 Baths • 2,740 sq ft</p>
+              <h2>{featured.title}</h2>
+              <p>{featured.details}</p>
             </div>
           </div>
         </div>

@@ -1,21 +1,25 @@
-const Hero = () => (
-  <section className="listing-hero">
-    <div className="listing-hero__content">
-      <p className="eyebrow">Punadhi properties</p>
-      <h1>Find premium homes near Adibatla.</h1>
-      <p>
-        Exclusive apartments, villas, and investment-ready homes in the most in-demand pockets of Hyderabad.
-      </p>
-      <div className="listing-hero__actions">
-        <a href="#properties" className="primary-button">
-          Explore Properties
-        </a>
-        <button type="button" className="secondary-link light">
-          Compare homes
-        </button>
+import { realEstateMock } from '../../mocks/realEstate'
+
+const Hero = () => {
+  const { hero } = realEstateMock
+
+  return (
+    <section className="listing-hero">
+      <div className="listing-hero__content">
+        <p className="eyebrow">{hero.eyebrow}</p>
+        <h1>{hero.title}</h1>
+        <p>{hero.description}</p>
+        <div className="listing-hero__actions">
+          <a href="#properties" className="primary-button">
+            {hero.primaryButton}
+          </a>
+          <button type="button" className="secondary-link light">
+            {hero.secondaryButton}
+          </button>
+        </div>
       </div>
-    </div>
-  </section>
-)
+    </section>
+  )
+}
 
 export default Hero

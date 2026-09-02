@@ -1,31 +1,29 @@
-const featured = {
-  image: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80',
-  title: 'Premium Gated Villa',
-  price: '₹1.5Cr',
-  location: 'Bongloor',
-  features: ['4 BHK', '3200 sqft', 'Private Pool', 'Clubhouse'],
-}
+import { realEstateMock } from '../../mocks/realEstate'
 
-const FeaturedProperty = () => (
-  <section className="featured-section">
-    <h2>Featured Property</h2>
-    <div className="featured-panel">
-      <img src={featured.image} alt={featured.title} className="featured-panel__image" />
-      <div className="featured-panel__content">
-        <h3>{featured.title}</h3>
-        <div className="featured-panel__price">{featured.price}</div>
-        <div className="featured-panel__location">{featured.location}</div>
-        <ul className="featured-panel__features">
-          {featured.features.map((f, i) => (
-            <li key={i}>{f}</li>
-          ))}
-        </ul>
-        <a href="#" className="property-card__link">
-          View Details
-        </a>
+const FeaturedProperty = () => {
+  const { featuredProperty } = realEstateMock
+
+  return (
+    <section className="featured-section">
+      <h2>Featured Property</h2>
+      <div className="featured-panel">
+        <img src={featuredProperty.image} alt={featuredProperty.title} className="featured-panel__image" />
+        <div className="featured-panel__content">
+          <h3>{featuredProperty.title}</h3>
+          <div className="featured-panel__price">{featuredProperty.price}</div>
+          <div className="featured-panel__location">{featuredProperty.location}</div>
+          <ul className="featured-panel__features">
+            {featuredProperty.features.map((f, i) => (
+              <li key={`${f}-${i}`}>{f}</li>
+            ))}
+          </ul>
+          <a href="#" className="property-card__link">
+            View Details
+          </a>
+        </div>
       </div>
-    </div>
-  </section>
-)
+    </section>
+  )
+}
 
 export default FeaturedProperty

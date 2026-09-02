@@ -1,22 +1,21 @@
-const points = [
-  '100% Trusted & Verified Listings',
-  'Local Hyderabad Expertise',
-  'Fast Response & Support',
-  'Transparent Pricing',
-]
+import { realEstateMock } from '../../mocks/realEstate'
 
-const WhyChooseUs = () => (
-  <section className="why-choose">
-    <h2>Why Choose Us?</h2>
-    <ul className="why-choose__list">
-      {points.map((p, i) => (
-        <li key={i}>
-          <span className="checkmark">✔</span>
-          <span>{p}</span>
-        </li>
-      ))}
-    </ul>
-  </section>
-)
+const WhyChooseUs = () => {
+  const { whyChooseUs } = realEstateMock
+
+  return (
+    <section className="why-choose">
+      <h2>Why Choose Us?</h2>
+      <ul className="why-choose__list">
+        {whyChooseUs.map((p, i) => (
+          <li key={`${p}-${i}`}>
+            <span className="checkmark">✔</span>
+            <span>{p}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
 
 export default WhyChooseUs
