@@ -2,7 +2,7 @@ import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import Breadcrumbs from '../../components/Breadcrumbs'
-import '../../styles/PostProperty.css'
+import '../../styles/PostProperty.scss'
 
 const STORAGE_KEY = 'punadhi_property_submissions'
 

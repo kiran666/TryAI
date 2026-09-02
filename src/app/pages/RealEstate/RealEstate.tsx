@@ -6,7 +6,7 @@ import PropertyGrid from '../../../components/realEstate/PropertyGrid'
 import FeaturedProperty from '../../../components/realEstate/FeaturedProperty'
 import WhyChooseUs from '../../../components/realEstate/WhyChooseUs'
 import ContactForm from '../../../components/realEstate/ContactForm'
-import '../../../styles/RealEstate.css'
+import '../../../styles/RealEstate.scss'
 
 export const RealEstate = () => (
   <div className="real-estate-page">

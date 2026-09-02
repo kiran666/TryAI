@@ -1,0 +1,18 @@
+{
+  "name": "Punadhi",
+  "short_name": "Punadhi",
+  "description": "Premium property marketplace for buyers and sellers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090a",
+  "theme_color": "#7d1d2d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/punadhi-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

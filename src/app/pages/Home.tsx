@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import Breadcrumbs from '../../components/Breadcrumbs'
-import '../../styles/Home.css'
+import '../../styles/Home.scss'
 
 const Home = () => {
   return (
