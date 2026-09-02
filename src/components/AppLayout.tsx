@@ -8,6 +8,7 @@ type AppLayoutProps = {
 const navItems = [
   { label: 'Home', to: '/' },
   { label: 'Listings', to: '/real-estate' },
+  { label: 'Things to Know', to: '/things-to-know' },
   { label: 'Post Property', to: '/post-property' },
   { label: 'Admin', to: '/admin' },
 ]
@@ -18,7 +19,11 @@ const AppLayout = ({ children }: AppLayoutProps) => {
       <header className="app-header">
         <div className="app-header__inner">
           <Link to="/" className="app-brand" aria-label="Punadhi home">
-            <span className="app-brand__mark">P</span>
+            <img
+              src="/punadhi-icon.svg"
+              alt="Punadhi"
+              className="app-brand__mark"
+            />
             <span className="app-brand__text">Punadhi</span>
           </Link>
 
